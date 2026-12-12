@@ -1,5 +1,9 @@
 # Sparkify churn radar: predicting and explaining customer churn
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ssparkify-churn-radar.streamlit.app/)
+
+**Live dashboard:** https://ssparkify-churn-radar.streamlit.app/
+
 Predicts which users of a music-streaming app ("Sparkify") are likely to cancel their
 subscription, explains **why** for every user, and picks the alert threshold that
 **minimises business cost** instead of using the default 0.5.
