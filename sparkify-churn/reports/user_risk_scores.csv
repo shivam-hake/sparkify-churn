@@ -1,0 +1,226 @@
+userId,churn_probability,risk_band,flag_for_offer,top_reasons,actually_churned
+100009,0.785,High,1,Days since sign-up: low (37.44); Sessions per week: high (2.70); Thumbs down per 100 songs: high (1.54),1
+200024,0.769,High,1,Days since sign-up: low (28.43); Sessions per week: high (2.90); Thumbs down per 100 songs: high (3.12),1
+129,0.744,High,1,Days since sign-up: low (16.74); Sessions per week: high (3.39); Thumbs down per 100 songs: high (2.11),1
+100019,0.739,High,1,Sessions per week: high (9.09); Days since sign-up: low (31.20); Thumbs down per 100 songs: high (1.61),1
+200018,0.727,High,1,Days since sign-up: low (48.57); Thumbs down per 100 songs: high (3.00); Sessions per week: high (2.32),1
+100011,0.705,High,1,Sessions per week: high (7.00); Days since sign-up: low (5.16); Thumbs down per 100 songs: high (9.09),1
+17,0.7,High,1,Days since sign-up: low (13.10); Sessions per week: high (4.59); Thumbs down per 100 songs: high (1.40),1
+100012,0.683,High,1,Days since sign-up: low (43.05); Thumbs down per 100 songs: high (1.89); Share of ratings that are thumbs down: high (0.33),1
+100006,0.682,High,1,Days since sign-up: low (9.13); Sessions per week: high (7.00); Thumbs down per 100 songs: high (7.69),1
+100022,0.679,High,1,Days since sign-up: low (47.92); Sessions per week: high (3.30); Thumbs down per 100 songs: high (2.94),1
+32,0.661,High,1,Days since sign-up: low (21.59); Sessions per week: high (4.00); Downgrade page visits per session: high (0.67),1
+63,0.661,High,1,Sessions per week: high (7.00); Days since sign-up: low (39.34); Songs per day: high (87.00),0
+28,0.636,High,1,Days since sign-up: low (44.31); Sessions per week: high (4.12); Thumbs down per 100 songs: high (1.51),1
+100001,0.632,High,1,Sessions per week: high (19.90); Days since sign-up: low (44.80); Thumbs down per 100 songs: high (1.50),1
+100013,0.626,High,1,Days since sign-up: low (44.18); Sessions per week: high (3.16); Share of ratings that are thumbs down: high (0.28),1
+300007,0.626,High,1,Sessions per week: high (7.00); Days since sign-up: low (11.55); Songs per day: high (111.00),1
+100023,0.624,High,1,Days since sign-up: low (32.36); Sessions per week: high (7.47); Songs per day: high (43.42),1
+58,0.621,High,1,Days since sign-up: low (26.23); Sessions per week: high (4.04); Songs per day: high (81.44),1
+200001,0.607,High,1,Sessions per week: high (2.96); Days since sign-up: low (15.91); Friends added per 100 songs: low (0.00),1
+53,0.6,High,1,Days since sign-up: low (53.02); Sessions per week: high (3.16); Downgrade page visits per session: high (0.59),1
+100025,0.584,High,1,Thumbs down per 100 songs: high (1.43); Share of ratings that are thumbs down: high (0.26); Downgrade page visits per session: high (0.71),1
+18,0.58,High,1,Sessions per week: high (8.18); Days since sign-up: low (38.43); Downgrade page visits per session: high (0.50),1
+87,0.573,High,1,Sessions per week: high (9.03); Songs per day: high (39.58); Days since sign-up: low (59.13),1
+100017,0.569,High,1,Sessions per week: high (7.00); Thumbs down per 100 songs: high (1.92); Share of ratings that are thumbs down: high (0.33),1
+73,0.56,High,1,Days since sign-up: low (49.76); Thumbs down per 100 songs: high (1.86); Share of ratings that are thumbs down: high (0.33),1
+100003,0.553,High,1,Sessions per week: high (6.94); Days since sign-up: low (22.75); Friends added per 100 songs: low (0.00),1
+100024,0.547,High,1,Sessions per week: high (7.00); Days since sign-up: low (27.22); Friends added per 100 songs: low (0.00),1
+19,0.544,High,1,Days since sign-up: low (21.45); Sessions per week: high (7.00); Share of ratings that are thumbs down: high (0.29),0
+156,0.536,High,1,Sessions per week: high (7.00); Days since sign-up: low (0.31); Ads per 100 songs: high (33.33),0
+105,0.529,High,1,Sessions per week: high (3.50); Days since sign-up: low (29.61); Songs per day: high (76.36),1
+200017,0.523,High,1,Thumbs down per 100 songs: high (3.25); Share of ratings that are thumbs down: high (0.36); Sessions per week: low (1.99),1
+51,0.512,High,1,Days since sign-up: low (19.45); Sessions per week: high (4.44); Songs per day: high (133.80),1
+122,0.499,Medium,1,Days since sign-up: low (52.82); Thumbs down per 100 songs: high (2.44); Share of ratings that are thumbs down: high (0.25),1
+200021,0.492,Medium,1,Sessions per week: high (4.03); Thumbs down per 100 songs: high (2.85); Share of ratings that are thumbs down: high (0.39),1
+151,0.484,Medium,1,Sessions per week: high (7.00); Days since sign-up: low (42.57); Songs per day: high (138.00),0
+103,0.483,Medium,1,Days since sign-up: low (42.13); Sessions per week: high (2.47); Songs per day: high (34.44),1
+121,0.481,Medium,1,Sessions per week: high (6.18); Songs per day: high (49.34); Artist variety: low (0.81),1
+84,0.477,Medium,1,Days since sign-up: low (52.47); Sessions per week: high (2.94); Friends added per 100 songs: low (0.00),0
+200012,0.474,Medium,1,Sessions per week: high (5.06); Thumbs down per 100 songs: high (1.52); Share of ratings that are thumbs down: high (0.25),0
+12,0.465,Medium,1,Sessions per week: high (3.28); Songs per day: high (45.14); Downgrade page visits per session: high (0.56),1
+200020,0.452,Medium,1,Sessions per week: high (5.35); Thumbs down per 100 songs: high (3.08); Share of ratings that are thumbs down: high (0.39),1
+133,0.446,Medium,1,Sessions per week: high (7.00); Days since sign-up: low (39.88); Artist variety: high (1.00),0
+101,0.445,Medium,1,Days since sign-up: low (53.96); Sessions per week: high (4.41); Songs per day: high (113.31),1
+200016,0.424,Medium,1,Days since sign-up: low (55.77); Thumbs down per 100 songs: high (2.43); Friends added per 100 songs: low (0.00),1
+300024,0.421,Medium,1,Sessions per week: high (7.00); Days since sign-up: low (38.90); Songs per day: high (88.00),0
+152,0.413,Medium,1,Days since sign-up: low (31.04); Sessions per week: high (4.42); Songs per day: high (44.43),0
+106,0.411,Medium,1,Days since sign-up: low (40.36); Sessions per week: high (2.81); Recent activity trend: high (1.64),1
+100005,0.4,Medium,1,Thumbs down per 100 songs: high (1.95); Share of ratings that are thumbs down: high (0.30); Ads per 100 songs: high (11.69),1
+29,0.387,Medium,1,Sessions per week: high (5.49); Days since sign-up: low (60.10); Songs per day: high (69.90),1
+200006,0.387,Medium,1,Thumbs down per 100 songs: high (3.51); Sessions per week: high (2.59); Share of ratings that are thumbs down: high (0.47),0
+200011,0.386,Medium,1,Thumbs down per 100 songs: high (3.69); Sessions per week: high (2.52); Share of ratings that are thumbs down: high (0.39),1
+143,0.384,Medium,1,Sessions per week: high (3.06); Ads per 100 songs: high (14.85); Artist variety: high (0.97),1
+200015,0.381,Medium,1,Thumbs down per 100 songs: high (3.88); Share of ratings that are thumbs down: high (0.50); Ads per 100 songs: high (8.53),1
+153,0.37,Medium,1,Days since sign-up: low (27.37); Sessions per week: high (2.90); Songs per day: high (43.32),0
+200023,0.357,Medium,1,Sessions per week: high (8.80); Thumbs down per 100 songs: high (2.47); Songs per day: high (48.88),0
+3,0.351,Medium,1,Thumbs down per 100 songs: high (1.40); Downgrade page visits per session: high (0.50); Friends added per 100 songs: low (0.47),1
+125,0.35,Medium,1,Sessions per week: high (7.00); Ads per 100 songs: high (12.50); Artist variety: high (1.00),1
+100021,0.342,Medium,1,Thumbs down per 100 songs: high (2.17); Share of ratings that are thumbs down: high (0.31); Recent activity trend: high (2.65),1
+200009,0.338,Medium,1,Thumbs down per 100 songs: high (3.32); Share of ratings that are thumbs down: high (0.44); Days since sign-up: low (58.84),0
+200025,0.333,Medium,1,Thumbs down per 100 songs: high (3.42); Sessions per week: high (2.43); Share of ratings that are thumbs down: high (0.36),0
+100010,0.327,Medium,1,Days since sign-up: low (55.64); Thumbs down per 100 songs: high (1.82); Ads per 100 songs: high (18.91),0
+100007,0.324,Medium,1,Thumbs down per 100 songs: high (1.42); Share of ratings that are thumbs down: high (0.24); Downgrade page visits per session: high (0.78),1
+9,0.324,Medium,1,Sessions per week: high (3.58); Days since sign-up: low (60.83); Songs per day: high (44.16),0
+100004,0.323,Medium,1,Sessions per week: high (2.58); Ads per 100 songs: high (9.13); Thumbs down per 100 songs: high (1.17),0
+200010,0.319,Medium,1,Days since sign-up: low (38.14); Thumbs down per 100 songs: high (2.95); Share of ratings that are thumbs down: high (0.33),0
+54,0.316,Medium,1,Sessions per week: high (6.05); Songs per day: high (66.38); Friends added per 100 songs: low (1.16),1
+71,0.302,Medium,1,Days since sign-up: low (52.76); Thumbs down per 100 songs: high (1.52); Downgrade page visits per session: high (0.75),0
+200019,0.296,Medium,1,Thumbs down per 100 songs: high (3.43); Downgrade page visits per session: high (0.60); Share of ratings that are thumbs down: high (0.38),0
+72,0.285,Medium,1,Sessions per week: high (7.00); Songs per day: high (85.00); Artist variety: high (0.96),0
+200003,0.257,Medium,1,Thumbs down per 100 songs: high (3.33); Share of ratings that are thumbs down: high (0.40); Artist variety: high (0.82),0
+95,0.252,Medium,1,Sessions per week: high (3.82); Thumbs down per 100 songs: high (1.48); Playlist adds per 100 songs: low (2.72),0
+100015,0.251,Medium,1,Ads per 100 songs: high (8.62); Playlist adds per 100 songs: low (2.75); Downgrade page visits per session: low (0.42),1
+200022,0.249,Medium,1,Thumbs down per 100 songs: high (2.87); Share of ratings that are thumbs down: high (0.38); Ads per 100 songs: high (9.77),0
+200004,0.247,Medium,1,Sessions per week: high (3.56); Thumbs down per 100 songs: high (3.10); Share of ratings that are thumbs down: high (0.39),0
+135,0.245,Medium,1,Sessions per week: high (7.00); Artist variety: high (1.00); Friends added per 100 songs: low (0.00),0
+300003,0.237,Medium,1,Sessions per week: high (7.00); Artist variety: high (0.96); Friends added per 100 songs: low (0.00),0
+11,0.236,Medium,1,Artist variety: high (0.83); Recent activity trend: high (1.85); Friends added per 100 songs: low (0.93),0
+57,0.233,Medium,1,Thumbs down per 100 songs: high (2.17); Share of ratings that are thumbs down: high (0.40); Playlist adds per 100 songs: low (0.00),0
+70,0.232,Medium,1,Sessions per week: high (2.87); Songs per day: high (33.92); Downgrade page visits per session: high (0.72),1
+56,0.232,Medium,1,Sessions per week: high (2.87); Playlist adds per 100 songs: low (2.72); Uses Windows: no (0.00),0
+100014,0.227,Medium,1,Downgrade page visits per session: high (0.50); Thumbs down per 100 songs: high (1.17); Ads per 100 songs: low (0.78),1
+30,0.226,Medium,1,Sessions per week: high (3.67); Recent activity trend: high (1.64); Thumbs up per 100 songs: low (4.38),0
+85,0.225,Medium,1,Sessions per week: high (4.86); Songs per day: high (61.27); Recent activity trend: high (1.78),0
+155,0.223,Medium,1,Days since sign-up: low (23.56); Help page visits per session: high (1.50); Downgrade page visits per session: high (2.00),0
+300011,0.22,Low,0,Sessions per week: high (8.85); Songs per day: high (76.87); Days since sign-up: low (61.18),0
+36,0.219,Low,0,Sessions per week: high (2.49); Playlist adds per 100 songs: low (1.99); Recent activity trend: high (2.44),0
+146,0.211,Low,0,Ads per 100 songs: high (8.62); Artist variety: high (0.83); Playlist adds per 100 songs: low (2.00),0
+126,0.211,Low,0,Sessions per week: high (3.49); Songs per day: high (42.77); Downgrade page visits per session: high (0.73),0
+104,0.211,Low,0,Sessions per week: high (3.43); Playlist adds per 100 songs: low (2.41); Help page visits per session: high (0.58),0
+140,0.21,Low,0,Sessions per week: high (8.26); Songs per day: high (94.10); Playlist adds per 100 songs: low (2.61),0
+134,0.205,Low,0,Thumbs down per 100 songs: high (2.70); Share of ratings that are thumbs down: high (0.25); Artist variety: high (1.00),0
+112,0.204,Low,0,Share of ratings that are thumbs down: high (0.25); Ads per 100 songs: high (9.77); Artist variety: high (0.91),0
+13,0.202,Low,0,Sessions per week: high (3.88); Errors per session: low (0.00); Uses Windows: no (0.00),0
+154,0.201,Low,0,Days since sign-up: low (23.87); Songs per session: low (28.00); Ads per 100 songs: high (11.90),0
+102,0.201,Low,0,Share of ratings that are thumbs down: high (0.25); Ads per 100 songs: high (10.76); Playlist adds per 100 songs: low (0.63),0
+83,0.194,Low,0,Sessions per week: high (3.52); Downgrade page visits per session: high (0.50); Playlist adds per 100 songs: low (2.27),0
+64,0.193,Low,0,Days since sign-up: low (49.15); Recent activity trend: high (3.81); Artist variety: high (1.00),0
+80,0.191,Low,0,Share of ratings that are thumbs down: high (0.27); Days since sign-up: low (58.54); Artist variety: high (0.89),0
+98,0.188,Low,0,Sessions per week: high (3.30); Songs per day: high (40.40); Thumbs up per 100 songs: low (4.79),0
+200014,0.182,Low,0,Thumbs down per 100 songs: high (3.75); Share of ratings that are thumbs down: high (0.39); Recent activity trend: high (2.63),0
+300001,0.182,Low,0,Sessions per week: high (2.49); Settings visits per session: high (0.89); Thumbs up per 100 songs: high (8.46),1
+200008,0.179,Low,0,Thumbs down per 100 songs: high (3.12); Share of ratings that are thumbs down: high (0.43); Playlist adds per 100 songs: low (2.70),0
+114,0.179,Low,0,Friends added per 100 songs: low (1.01); Sessions per week: high (2.33); Playlist adds per 100 songs: low (2.63),0
+6,0.178,Low,0,Sessions per week: high (2.83); Songs per day: high (53.26); Playlist adds per 100 songs: low (2.63),0
+200007,0.177,Low,0,Days since sign-up: low (53.40); Recent activity trend: high (5.64); Artist variety: high (0.98),0
+100018,0.177,Low,0,Sessions per week: high (2.74); Recent activity trend: high (2.12); Errors per session: low (0.00),0
+109,0.176,Low,0,Artist variety: low (0.81); Sessions per week: high (2.08); Downgrade page visits per session: high (1.00),0
+100,0.173,Low,0,Sessions per week: high (4.15); Songs per day: high (45.48); Playlist adds per 100 songs: low (2.27),0
+118,0.172,Low,0,Sessions per week: high (3.00); Songs per day: high (42.41); Playlist adds per 100 songs: low (2.61),0
+65,0.17,Low,0,Sessions per week: high (2.74); Settings visits per session: high (1.00); Recent activity trend: high (3.19),0
+200002,0.167,Low,0,Thumbs down per 100 songs: high (1.55); Playlist adds per 100 songs: low (2.07); Downgrade page visits per session: high (0.83),0
+88,0.166,Low,0,Sessions per week: high (3.22); Songs per day: high (36.16); Downgrade page visits per session: high (0.69),0
+300018,0.165,Low,0,Sessions per week: high (3.87); Thumbs down per 100 songs: high (1.46); Help page visits per session: high (0.57),0
+38,0.165,Low,0,Thumbs down per 100 songs: high (1.59); Share of ratings that are thumbs down: high (0.24); Downgrade page visits per session: high (0.56),0
+39,0.161,Low,0,Sessions per week: high (12.33); Songs per day: high (131.78); Downgrade page visits per session: high (0.68),0
+44,0.16,Low,0,Days since sign-up: low (37.10); Recent activity trend: high (4.18); Artist variety: high (0.86),0
+42,0.159,Low,0,Sessions per week: high (5.48); Songs per day: high (59.46); Thumbs up per 100 songs: low (4.65),0
+149,0.158,Low,0,Days since sign-up: low (46.18); Artist variety: high (0.93); Uses Windows: no (0.00),0
+124,0.157,Low,0,Sessions per week: high (3.38); Songs per day: high (67.99); Help page visits per session: high (0.79),0
+300014,0.156,Low,0,Thumbs down per 100 songs: high (2.86); Artist variety: high (0.89); Friends added per 100 songs: low (1.07),0
+300006,0.156,Low,0,Artist variety: high (0.92); Recent activity trend: high (3.13); Errors per session: low (0.00),0
+4,0.151,Low,0,Sessions per week: high (2.54); Help page visits per session: high (0.55); Thumbs up per 100 songs: low (4.64),0
+5,0.149,Low,0,Days since sign-up: low (48.39); Artist variety: high (0.96); Songs per session: low (26.83),0
+78,0.148,Low,0,Days since sign-up: low (60.59); Artist variety: high (0.89); Thumbs down per 100 songs: high (1.18),0
+92,0.148,Low,0,Sessions per week: high (9.96); Songs per day: high (98.34); Downgrade page visits per session: high (0.79),0
+74,0.146,Low,0,Sessions per week: high (2.69); Songs per day: high (40.15); Settings visits per session: high (0.74),0
+97,0.143,Low,0,Sessions per week: high (3.85); Songs per day: high (36.24); Downgrade page visits per session: high (0.57),0
+300020,0.143,Low,0,Days since sign-up: low (48.59); Artist variety: high (0.91); Help page visits per session: high (0.67),0
+300012,0.133,Low,0,Ads per 100 songs: low (0.62); Downgrade page visits per session: low (0.43); Artist variety: high (0.82),0
+123,0.133,Low,0,Ads per 100 songs: high (9.33); Sessions per week: low (1.98); Artist variety: high (0.98),0
+300021,0.13,Low,0,Sessions per week: high (6.82); Songs per day: high (64.11); Uses Windows: no (0.00),0
+55,0.129,Low,0,Artist variety: high (0.90); Recent activity trend: high (4.71); Thumbs down per 100 songs: high (1.31),0
+108,0.128,Low,0,Thumbs up per 100 songs: low (3.16); Share of ratings that are thumbs down: high (0.23); Days since sign-up: low (62.24),0
+22,0.128,Low,0,Days since sign-up: low (61.49); Songs per session: low (14.00); Ads per 100 songs: high (14.29),0
+300015,0.127,Low,0,Sessions per week: high (3.86); Songs per day: high (42.14); Downgrade page visits per session: high (0.67),0
+82,0.125,Low,0,Downgrade page visits per session: high (0.76); Thumbs down per 100 songs: high (1.17); Recent activity trend: high (2.00),0
+110,0.123,Low,0,Thumbs down per 100 songs: high (1.12); Ads per 100 songs: high (9.55); Playlist adds per 100 songs: low (1.69),0
+35,0.121,Low,0,Sessions per week: high (4.50); Uses Windows: no (0.00); Thumbs up per 100 songs: low (4.41),0
+10,0.12,Low,0,Days since sign-up: low (51.76); Artist variety: high (0.84); Playlist adds per 100 songs: low (1.34),0
+81,0.12,Low,0,Friends added per 100 songs: low (1.17); Settings visits per session: high (1.11); Playlist adds per 100 songs: low (2.58),0
+43,0.12,Low,0,Thumbs down per 100 songs: high (1.13); Ads per 100 songs: high (10.17); Playlist adds per 100 songs: low (2.26),0
+76,0.119,Low,0,Days since sign-up: low (56.86); Playlist adds per 100 songs: low (1.89); Artist variety: high (0.92),0
+300022,0.119,Low,0,Thumbs down per 100 songs: high (1.37); Thumbs up per 100 songs: high (6.87); Artist variety: high (0.90),0
+300017,0.117,Low,0,Sessions per week: high (7.46); Songs per day: high (61.44); Upgrade page visits per session: low (0.00),0
+300004,0.117,Low,0,Friends added per 100 songs: low (0.98); Playlist adds per 100 songs: low (1.47); Artist variety: high (0.92),0
+15,0.117,Low,0,Days since sign-up: low (56.51); Songs per day: high (34.94); Settings visits per session: high (1.07),0
+86,0.115,Low,0,Downgrade page visits per session: high (0.60); Settings visits per session: high (1.10); Artist variety: high (0.84),0
+20,0.115,Low,0,Thumbs down per 100 songs: high (1.16); Sessions per week: high (2.31); Help page visits per session: high (1.00),0
+144,0.115,Low,0,Ads per 100 songs: high (9.18); Artist variety: high (0.99); Upgrade page visits per session: low (0.00),0
+300023,0.113,Low,0,Sessions per week: high (3.23); Downgrade page visits per session: low (0.44); Thumbs up per 100 songs: high (9.40),0
+136,0.11,Low,0,Sessions per week: high (2.63); Recent activity trend: high (2.59); Songs per day: high (36.21),0
+90,0.109,Low,0,Friends added per 100 songs: low (0.00); Playlist adds per 100 songs: low (0.00); Artist variety: high (1.00),0
+96,0.108,Low,0,Recent activity trend: high (1.97); Sessions per week: high (2.29); Uses Windows: no (0.00),0
+27,0.107,Low,0,Ads per 100 songs: high (9.55); Artist variety: high (0.91); Playlist adds per 100 songs: low (1.82),0
+40,0.105,Low,0,Sessions per week: high (2.61); Errors per session: low (0.00); Help page visits per session: high (0.53),0
+100002,0.105,Low,0,Downgrade page visits per session: high (0.50); Friends added per 100 songs: low (0.51); Playlist adds per 100 songs: low (2.56),0
+131,0.105,Low,0,Sessions per week: high (2.23); Uses Windows: no (0.00); Thumbs down per 100 songs: high (1.28),0
+300013,0.104,Low,0,Downgrade page visits per session: high (0.50); Recent activity trend: high (5.35); Artist variety: high (0.87),0
+24,0.102,Low,0,Artist variety: high (0.83); Playlist adds per 100 songs: low (2.49); Errors per session: low (0.00),0
+139,0.101,Low,0,Artist variety: high (0.89); Thumbs down per 100 songs: high (1.33); Thumbs up per 100 songs: low (4.77),0
+132,0.1,Low,0,Songs per day: high (38.18); Settings visits per session: high (1.06); Sessions per week: high (2.22),0
+59,0.1,Low,0,Playlist adds per 100 songs: low (1.93); Thumbs down per 100 songs: high (1.24); Thumbs up per 100 songs: low (4.14),0
+138,0.098,Low,0,Songs per day: high (36.91); Ads per 100 songs: low (0.82); Settings visits per session: high (1.13),0
+147,0.096,Low,0,Downgrade page visits per session: high (0.60); Artist variety: high (0.85); Recent activity trend: high (3.60),0
+61,0.095,Low,0,Downgrade page visits per session: high (0.53); Sessions per week: high (2.31); Recent activity trend: high (1.89),0
+68,0.095,Low,0,Ads per 100 songs: high (13.79); Songs per session: low (14.50); Artist variety: high (1.00),0
+300010,0.094,Low,0,Ads per 100 songs: high (9.51); Recent activity trend: high (1.88); Artist variety: high (0.93),0
+300002,0.093,Low,0,Sessions per week: high (2.31); Recent activity trend: high (1.77); Downgrade page visits per session: low (0.44),0
+60,0.092,Low,0,Sessions per week: high (2.77); Songs per day: high (36.14); Recent activity trend: high (1.58),0
+300005,0.091,Low,0,Ads per 100 songs: low (0.64); Thumbs down per 100 songs: high (1.28); Artist variety: high (0.92),0
+94,0.091,Low,0,Ads per 100 songs: high (8.22); Playlist adds per 100 songs: low (2.05); Artist variety: high (0.95),0
+91,0.087,Low,0,Songs per day: high (47.44); Settings visits per session: high (1.33); Playlist adds per 100 songs: low (2.48),0
+45,0.087,Low,0,Recent activity trend: high (3.52); Ads per 100 songs: low (0.88); Settings visits per session: high (0.94),0
+14,0.087,Low,0,Playlist adds per 100 songs: low (2.76); Recent activity trend: high (2.30); Downgrade page visits per session: high (1.09),0
+89,0.086,Low,0,Artist variety: high (0.82); Recent activity trend: high (2.43); Settings visits per session: high (2.00),0
+150,0.085,Low,0,Ads per 100 songs: high (9.55); Artist variety: high (0.96); Songs per session: low (19.78),0
+300008,0.084,Low,0,Thumbs down per 100 songs: high (1.15); Thumbs up per 100 songs: high (7.97); Upgrade page visits per session: low (0.00),0
+128,0.084,Low,0,Recent activity trend: high (2.18); Ads per 100 songs: low (0.64); Uses Windows: no (0.00),0
+66,0.083,Low,0,Sessions per week: high (2.64); Errors per session: low (0.00); Downgrade page visits per session: low (0.43),0
+99,0.082,Low,0,Recent activity trend: high (6.48); Artist variety: high (0.84); Errors per session: low (0.00),0
+23,0.081,Low,0,Recent activity trend: high (6.21); Artist variety: high (0.84); Downgrade page visits per session: high (1.25),0
+127,0.078,Low,0,Settings visits per session: high (0.94); Recent activity trend: high (7.22); Upgrade page visits per session: low (0.00),0
+117,0.077,Low,0,Artist variety: high (0.87); Songs per session: low (26.38); Thumbs up per 100 songs: low (3.21),0
+62,0.077,Low,0,Thumbs down per 100 songs: high (1.32); Settings visits per session: high (1.38); Help page visits per session: high (1.25),0
+47,0.076,Low,0,Friends added per 100 songs: low (0.00); Playlist adds per 100 songs: low (1.49); Artist variety: high (0.95),0
+137,0.074,Low,0,Recent activity trend: high (4.50); Artist variety: high (0.93); Playlist adds per 100 songs: low (2.60),0
+145,0.074,Low,0,Recent activity trend: high (2.56); Downgrade page visits per session: high (0.80); Settings visits per session: high (0.80),0
+8,0.073,Low,0,Thumbs down per 100 songs: high (1.20); Playlist adds per 100 songs: low (2.39); Artist variety: high (0.92),0
+300009,0.073,Low,0,Downgrade page visits per session: low (0.44); Thumbs up per 100 songs: high (9.25); Thumbs down per 100 songs: high (1.05),0
+113,0.072,Low,0,Sessions per week: high (2.80); Downgrade page visits per session: high (0.67); Uses Windows: no (0.00),0
+2,0.071,Low,0,Playlist adds per 100 songs: low (1.72); Settings visits per session: high (0.86); Help page visits per session: high (0.57),0
+33,0.071,Low,0,Thumbs up per 100 songs: high (6.28); Settings visits per session: high (0.92); Recent activity trend: high (2.04),0
+26,0.07,Low,0,Ads per 100 songs: high (8.63); Artist variety: high (0.90); Help page visits per session: high (0.50),0
+100008,0.068,Low,0,Recent activity trend: high (4.78); Thumbs up per 100 songs: low (4.79); Downgrade page visits per session: high (1.67),0
+7,0.068,Low,0,Ads per 100 songs: high (10.67); Artist variety: high (0.95); Songs per session: low (21.43),0
+142,0.068,Low,0,Playlist adds per 100 songs: low (2.67); Settings visits per session: high (0.88); Help page visits per session: high (0.94),0
+115,0.068,Low,0,Thumbs down per 100 songs: high (1.38); Settings visits per session: high (1.40); Ads per 100 songs: low (0.63),0
+300019,0.068,Low,0,Artist variety: low (0.81); Thumbs down per 100 songs: high (1.00); Help page visits per session: high (0.78),0
+111,0.067,Low,0,Downgrade page visits per session: high (0.86); Recent activity trend: high (1.63); Ads per 100 songs: low (0.43),0
+46,0.066,Low,0,Downgrade page visits per session: high (0.60); Settings visits per session: high (1.00); Thumbs up per 100 songs: low (4.79),0
+300025,0.066,Low,0,Downgrade page visits per session: low (0.44); Thumbs up per 100 songs: high (10.72); Thumbs down per 100 songs: high (1.00),0
+100016,0.066,Low,0,Downgrade page visits per session: high (0.75); Artist variety: low (0.81); Playlist adds per 100 songs: low (1.13),0
+34,0.065,Low,0,Artist variety: high (1.00); Friends added per 100 songs: low (0.00); Songs per session: low (17.67),0
+77,0.065,Low,0,Ads per 100 songs: low (0.57); Playlist adds per 100 songs: low (2.20); Friends added per 100 songs: low (0.76),0
+37,0.063,Low,0,Playlist adds per 100 songs: low (2.62); Recent activity trend: high (1.86); Downgrade page visits per session: high (0.87),0
+16,0.06,Low,0,Downgrade page visits per session: high (0.78); Artist variety: high (0.81); Help page visits per session: high (0.89),0
+93,0.059,Low,0,Recent activity trend: high (3.88); Playlist adds per 100 songs: low (2.66); Errors per session: low (0.00),0
+67,0.058,Low,0,Downgrade page visits per session: high (1.00); Uses Windows: no (0.00); Help page visits per session: high (0.62),0
+79,0.058,Low,0,Artist variety: high (0.90); Playlist adds per 100 songs: low (2.39); Errors per session: low (0.00),0
+148,0.057,Low,0,Playlist adds per 100 songs: low (1.26); Artist variety: high (0.88); Thumbs up per 100 songs: high (7.04),0
+41,0.057,Low,0,Songs per day: high (36.57); Settings visits per session: high (0.75); Recent activity trend: high (1.96),0
+50,0.054,Low,0,Artist variety: high (0.84); Recent activity trend: high (1.88); Settings visits per session: high (1.12),0
+21,0.051,Low,0,Playlist adds per 100 songs: low (1.80); Artist variety: high (0.83); Help page visits per session: high (1.00),0
+116,0.051,Low,0,Artist variety: high (0.95); Songs per session: low (21.00); Uses Windows: no (0.00),0
+141,0.05,Low,0,Thumbs up per 100 songs: low (4.52); Uses Windows: no (0.00); Errors per session: low (0.00),0
+119,0.05,Low,0,Artist variety: high (0.96); Songs per session: low (28.83); Help page visits per session: high (0.50),0
+200005,0.05,Low,0,Artist variety: high (0.94); Songs per session: low (23.17); Uses Windows: no (0.00),0
+52,0.05,Low,0,Downgrade page visits per session: high (0.67); Settings visits per session: high (0.73); Songs per session: high (72.40),0
+300016,0.049,Low,0,Recent activity trend: high (1.72); Thumbs up per 100 songs: high (9.61); Ads per 100 songs: low (0.34),0
+25,0.047,Low,0,Downgrade page visits per session: high (0.73); Settings visits per session: high (0.73); Help page visits per session: high (0.60),0
+69,0.047,Low,0,Friends added per 100 songs: low (1.07); Help page visits per session: high (0.78); Thumbs up per 100 songs: high (6.40),0
+120,0.045,Low,0,Uses Windows: no (0.00); Upgrade page visits per session: low (0.00); Playlist adds per 100 songs: high (2.80),0
+107,0.045,Low,0,Artist variety: high (0.91); Friends added per 100 songs: low (0.81); Errors per session: low (0.00),0
+49,0.042,Low,0,Downgrade page visits per session: high (1.40); Help page visits per session: high (0.80); Artist variety: low (0.78),0
+75,0.042,Low,0,Downgrade page visits per session: high (1.00); Upgrade page visits per session: low (0.00); Artist variety: low (0.80),0

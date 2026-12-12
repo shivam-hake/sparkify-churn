@@ -1,0 +1,82 @@
+{
+  "n_users": 225,
+  "n_churners": 52,
+  "n_features": 25,
+  "train_users": 180,
+  "test_users": 45,
+  "best_params": {
+    "n_estimators": 51,
+    "learning_rate": 0.11506408247250169,
+    "num_leaves": 13,
+    "max_depth": 4,
+    "min_child_samples": 25,
+    "subsample": 0.6296178606936361,
+    "colsample_bytree": 0.6792328642721364,
+    "reg_lambda": 0.0029072088906598446,
+    "subsample_freq": 1
+  },
+  "threshold": 0.22,
+  "theoretical_threshold": 0.09090909090909091,
+  "cost_fp": 1,
+  "cost_fn": 10,
+  "cv_comparison": [
+    {
+      "model": "Dummy (always 'stay')",
+      "roc_auc_mean": 0.5,
+      "roc_auc_std": 0.0,
+      "pr_auc_mean": 0.2333,
+      "pr_auc_std": 0.0136
+    },
+    {
+      "model": "Logistic Regression",
+      "roc_auc_mean": 0.8036,
+      "roc_auc_std": 0.0803,
+      "pr_auc_mean": 0.6242,
+      "pr_auc_std": 0.1259
+    },
+    {
+      "model": "Random Forest",
+      "roc_auc_mean": 0.8231,
+      "roc_auc_std": 0.0912,
+      "pr_auc_mean": 0.637,
+      "pr_auc_std": 0.1619
+    },
+    {
+      "model": "LightGBM (default)",
+      "roc_auc_mean": 0.7922,
+      "roc_auc_std": 0.0881,
+      "pr_auc_mean": 0.5886,
+      "pr_auc_std": 0.1236
+    },
+    {
+      "model": "LightGBM (Optuna-tuned)",
+      "roc_auc_mean": 0.8315,
+      "roc_auc_std": 0.0949,
+      "pr_auc_mean": 0.6942,
+      "pr_auc_std": 0.173
+    }
+  ],
+  "test": {
+    "roc_auc": 0.9029,
+    "pr_auc": 0.7463,
+    "brier_calibrated": 0.1148,
+    "brier_uncalibrated": 0.1546,
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.6667,
+    "confusion_matrix": [
+      [
+        25,
+        10
+      ],
+      [
+        0,
+        10
+      ]
+    ],
+    "cost_model_threshold": 10,
+    "cost_default_0_5": 44,
+    "cost_no_offers": 100,
+    "cost_offer_everyone": 35
+  }
+}

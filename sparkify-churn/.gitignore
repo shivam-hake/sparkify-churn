@@ -1,0 +1,5 @@
+churn-env/
+__pycache__/
+data/raw/*.json
+data/processed/
+.ipynb_checkpoints/
